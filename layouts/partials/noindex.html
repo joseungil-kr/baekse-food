@@ -1,0 +1,5 @@
+{{- $noindex := false -}}
+{{- if in (slice "zh" "ja" "ru") .Lang -}}
+  {{- $noindex = true -}}
+{{- end -}}
+{{- return $noindex -}}
